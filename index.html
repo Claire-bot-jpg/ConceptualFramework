@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Conceptual Framework - Circular Professional</title>
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f2f4f7;
+        margin: 0;
+        padding: 40px;
+        min-height: 100vh;
+    }
+
+    h2 {
+        width: 100%;
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 60px; /* space below title */
+        font-size: 28px;
+    }
+
+    .diagram-container {
+        position: relative;
+        width: 600px;
+        height: 600px;
+        margin: 0 auto; /* centers the diagram horizontally */
+        margin-top: 40px;
+    }
+
+    .node {
+        position: absolute;
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color: #fff;
+        font-size: 13px;
+    }
+
+    .node h3 {
+        margin: 0 0 8px 0;
+        font-size: 15px;
+    }
+
+    .node ul {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+    }
+
+    /* Node colors and positions */
+    #individual { background-color: #3498db; top: 0; left: 210px; }
+    #context { background-color: #2ecc71; top: 380px; left: 50px; }
+    #success { background-color: #e67e22; top: 380px; left: 370px; }
+    #central { background-color: #9b59b6; top: 210px; left: 210px; }
+
+    /* SVG arrows */
+    svg {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+    }
+
+    .arrow {
+        fill: none;
+        stroke: #7f8c8d;
+        stroke-width: 3;
+        marker-end: url(#arrowhead);
+    }
+
+</style>
+</head>
+<body>
+
+<h2>Conceptual Framework</h2>
+
+<div class="diagram-container">
+
+    <!-- SVG Arrows -->
+    <svg>
+        <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" 
+                refX="10" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#7f8c8d" />
+            </marker>
+        </defs>
+        <!-- Curved arrows pointing to center -->
+        <path class="arrow" d="M300,180 C300,250 300,250 300,300" />
+        <path class="arrow" d="M90,480 C170,380 200,300 300,300" />
+        <path class="arrow" d="M510,480 C430,380 400,300 300,300" />
+    </svg>
+
+    <!-- Central Node -->
+    <div class="node" id="central">
+        <h3>Leadership Effectiveness</h3>
+        <ul>
+            <li>Career progression</li>
+            <li>Influence on organisational culture</li>
+            <li>Supporting future female leaders</li>
+        </ul>
+    </div>
+
+    <!-- Individual Characteristics -->
+    <div class="node" id="individual">
+        <h3>Individual Characteristics</h3>
+        <ul>
+            <li>Personality traits</li>
+            <li>Personal characteristics</li>
+            <li>Leadership styles</li>
+            <li>Values and motivations</li>
+        </ul>
+    </div>
+
+    <!-- Organisational Context -->
+    <div class="node" id="context">
+        <h3>Organisational Context</h3>
+        <ul>
+            <li>Organisational culture</li>
+            <li>Barriers & challenges</li>
+            <li>Opportunities & supports</li>
+            <li>Structural & policy influences</li>
+        </ul>
+    </div>
+
+    <!-- Female Leadership Success -->
+    <div class="node" id="success">
+        <h3>Female Leadership Success</h3>
+        <ul>
+            <li>Perceived effectiveness</li>
+            <li>Influence on culture</li>
+            <li>Role modelling</li>
+            <li>Future female leader support</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
